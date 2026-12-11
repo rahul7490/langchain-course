@@ -5,16 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2a7de50b-a808-4615-a3f3-86dc52bad770" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/langchain-course.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.python-version" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/langchain_course/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/langchain-course.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/langchain-course.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/langchain_course/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/langchain_course/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,61 +26,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2597017509122985" />
-      <entry key="MS500" value="2.8847471448988165" />
-      <entry key="S2" value="4.789571529776847" />
-      <entry key="S5" value="5.463302345819076" />
-      <entry key="S10" value="5.721948062420246" />
-      <entry key="S30" value="5.905503200399745" />
-      <entry key="S60" value="6.049857709895442" />
-      <entry key="M2" value="7.721814705071759" />
-      <entry key="M5" value="17.905194265984537" />
-      <entry key="M10" value="30.862967198711765" />
-      <entry key="M15" value="38.92411519442495" />
-      <entry key="M30" value="53.646029637591255" />
-      <entry key="H1" value="80.61159681022686" />
-      <entry key="H2" value="124.5013899288943" />
-      <entry key="H4" value="175.42454007634728" />
-      <entry key="D1" value="416.90040601727236" />
-      <entry key="W1" value="573.804558728518" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000011837" />
+      <entry key="S2" value="1.0011287264905553" />
+      <entry key="S5" value="1.092166718538996" />
+      <entry key="S10" value="1.5765891371852492" />
+      <entry key="S30" value="5.069936255226966" />
+      <entry key="S60" value="10.454152508546388" />
+      <entry key="M2" value="18.48313093460496" />
+      <entry key="M5" value="29.397693677899234" />
+      <entry key="M10" value="35.29562276238528" />
+      <entry key="M15" value="38.039438391410705" />
+      <entry key="M30" value="48.388480726018464" />
+      <entry key="H1" value="82.11593371359342" />
+      <entry key="H2" value="146.50063581656852" />
+      <entry key="H4" value="227.27658438268298" />
+      <entry key="D1" value="519.3515273702805" />
+      <entry key="W1" value="700.1288894008836" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1546081084873265E-203" />
-      <entry key="S2" value="1.8433544235973448E-51" />
-      <entry key="S5" value="5.103642466267981E-21" />
-      <entry key="S10" value="7.815762230477734E-11" />
-      <entry key="S30" value="8.006588104681347E-4" />
-      <entry key="S60" value="0.05432831978596093" />
-      <entry key="M2" value="0.46946396250367833" />
-      <entry key="M5" value="1.9013608302213065" />
-      <entry key="M10" value="3.2549278755060302" />
-      <entry key="M15" value="3.9553830038189286" />
-      <entry key="M30" value="4.980278602493903" />
-      <entry key="H1" value="6.353791659412827" />
-      <entry key="H2" value="8.292132816221292" />
-      <entry key="H4" value="10.44934483029473" />
-      <entry key="D1" value="20.410213797182408" />
-      <entry key="W1" value="26.623618959930692" />
+      <entry key="MS100" value="3.162814719038024E-11" />
+      <entry key="MS500" value="0.007943552135093407" />
+      <entry key="S2" value="0.2985407968784019" />
+      <entry key="S5" value="0.6167008892906344" />
+      <entry key="S10" value="0.7954277486505617" />
+      <entry key="S30" value="1.1535908996862516" />
+      <entry key="S60" value="1.5454156143599742" />
+      <entry key="M2" value="2.0078142639204573" />
+      <entry key="M5" value="2.503835042159452" />
+      <entry key="M10" value="2.7316264532137438" />
+      <entry key="M15" value="2.8311826748571836" />
+      <entry key="M30" value="3.240669714962955" />
+      <entry key="H1" value="4.691674054329894" />
+      <entry key="H2" value="7.493004574105072" />
+      <entry key="H4" value="10.969190804720153" />
+      <entry key="D1" value="23.157308475723305" />
+      <entry key="W1" value="30.38671936493222" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1785651901013026" />
-      <entry key="MS500" value="2.777579087209626" />
-      <entry key="S2" value="4.744922480857523" />
-      <entry key="S5" value="5.443367381999701" />
-      <entry key="S10" value="5.711601545248664" />
-      <entry key="S30" value="5.902723447502337" />
-      <entry key="S60" value="6.100786790739509" />
-      <entry key="M2" value="8.182812273910715" />
-      <entry key="M5" value="19.790934484722392" />
-      <entry key="M10" value="34.10122889425203" />
-      <entry key="M15" value="42.8639100470143" />
-      <entry key="M30" value="58.61403985358382" />
-      <entry key="H1" value="86.9559862962862" />
-      <entry key="H2" value="132.7866361175364" />
-      <entry key="H4" value="185.869301854652" />
-      <entry key="D1" value="437.3091059613498" />
-      <entry key="W1" value="600.4278965108191" />
+      <entry key="MS100" value="0.0025241266223388526" />
+      <entry key="MS500" value="0.302335885731547" />
+      <entry key="S2" value="0.8249607197822274" />
+      <entry key="S5" value="1.3357629093097876" />
+      <entry key="S10" value="2.104053179573537" />
+      <entry key="S30" value="6.053509589138438" />
+      <entry key="S60" value="11.862952973834696" />
+      <entry key="M2" value="20.38669266373234" />
+      <entry key="M5" value="31.839734569643397" />
+      <entry key="M10" value="37.99067245283439" />
+      <entry key="M15" value="40.844626857723995" />
+      <entry key="M30" value="51.61445476324189" />
+      <entry key="H1" value="86.79784865905567" />
+      <entry key="H2" value="153.98625862422315" />
+      <entry key="H4" value="238.24046063701937" />
+      <entry key="D1" value="542.5070380769217" />
+      <entry key="W1" value="730.5152762555689" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -99,23 +92,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.__init__.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "react-search-agent-rp",
-    "last_opened_file_path": "/Users/rahulpatel/Downloads/LangChainGraph/langchain-course",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.__init__.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;project/react-search-agent-rp&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/rahulpatel/Downloads/LangChainGraph/langchain-course&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -133,7 +126,10 @@
       <workItem from="1794900652157" duration="5390000" />
       <workItem from="1794975259325" duration="5665000" />
       <workItem from="1794981116957" duration="3488000" />
-      <workItem from="1795072393535" duration="14104000" />
+      <workItem from="1795072393535" duration="18630000" />
+      <workItem from="1796192332156" duration="2265000" />
+      <workItem from="1796816974097" duration="596000" />
+      <workItem from="1796824662777" duration="5602000" />
     </task>
     <servers />
   </component>
@@ -156,7 +152,7 @@
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/src/langchain_course/__init__.py</url>
-          <line>16</line>
+          <line>29</line>
           <option name="timeStamp" value="3" />
         </line-breakpoint>
       </breakpoints>
