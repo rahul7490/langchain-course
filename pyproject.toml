@@ -11,10 +11,16 @@ dependencies = [
     "black>=26.10.1",
     "isort>=9.0.2",
     "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
     "langchain-openai>=1.8.5",
+    "langchain-pinecone>=0.2.13",
     "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "langchain-unstructured>=1.0.1",
+    "pinecone>=7.3.0,<8",
     "python-dotenv>=1.2.4",
     "tavily-python>=0.8.5",
+    "unstructured>=0.27.39",
 ]
 
 [project.scripts]
